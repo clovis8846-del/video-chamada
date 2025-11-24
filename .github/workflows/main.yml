@@ -1,0 +1,23 @@
+<html>
+	<header>
+		<title>pagina inicio	
+		</title>	
+	</header>
+	<body>
+		<img src="Brejeiro.png" alt="Logo do site">
+	</body>
+<script type="text/javascript">
+  (function(w, d, x, id){
+    s=d.createElement('script');
+    s.src='https://demoprevendas1.my.connect.aws/connectwidget/static/amazon-connect-chat-interface-client.js';
+    s.async=1;
+    s.id=id;
+    d.getElementsByTagName('head')[0].appendChild(s);
+    w[x] =  w[x] || function() { (w[x].ac = w[x].ac || []).push(arguments) };
+  })(window, document, 'amazon_connect', 'bfe730aa-2291-4fe9-91b0-39f8c74520d0');
+  amazon_connect('styles', { iconType: 'CHAT_VOICE', openChat: { color: '#ffffff', backgroundColor: '#123456' }, closeChat: { color: '#ffffff', backgroundColor: '#123456'} });
+  amazon_connect('snippetId', 'QVFJREFIaXdlaTllQXR1SnQyK1JZc1Z3dWE3clBZQjQvWm15emlVb25scEltc3BJNmdIcGlJTzNOUkdzTDZBRC9odDBieDVKQUFBQWJqQnNCZ2txaGtpRzl3MEJCd2FnWHpCZEFnRUFNRmdHQ1NxR1NJYjNEUUVIQVRBZUJnbGdoa2dCWlFNRUFTNHdFUVFNS2p6eGpZVENjNG5leXE5Y0FnRVFnQ3NPNFIxdmtJUy9ZQUwvMUdpa09OeXZXMmdBSTBOUnJPNUxtVk5hYWk0bzNKTUZZQ3JSZTd1d0pabXE6OjZKN0V3bldUNzNIRU9PWTV1dUpVYWdKNkxFQlk3UTg0b2ZuQTFkZW55cTcxZENoSlNxNGY4VUZYQ010RG9POGJaVUtLTEQ4NFhxVWhXS3lxcFUzKzN0SzdZdFFoTFhHMmZVM2h2L25qcXVwUkthVnp0K0Z1azhSSURoWUdYVGhpV2tSaEtRUzFPM1ZsTEd4b2hUYSt6Yzlkd1pPbHRqdz0=');
+  amazon_connect('supportedMessagingContentTypes', [ 'text/plain', 'text/markdown', 'application/vnd.amazonaws.connect.message.interactive', 'application/vnd.amazonaws.connect.message.interactive.response' ]);
+</script>
+
+</html>
